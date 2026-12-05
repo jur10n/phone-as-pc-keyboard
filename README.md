@@ -1,18 +1,19 @@
 <div align="center">
 
-# KeyBridge · 手机变电脑键盘
+# Phone as PC Keyboard · 旧手机变电脑键盘平替
 
-**把安卓手机变成电脑的虚拟键盘 —— USB 数据线（免 root）或同一 WiFi 连接，按键实时注入电脑。**
-*Turn your Android phone into a PC keyboard over USB or WiFi.*
+**把闲置的旧安卓手机变成电脑键盘平替 —— USB 数据线（免 root）或同一 WiFi 连接，按键实时注入电脑。**
+换下来的旧手机不用吃灰：零硬件成本、不占桌面、延迟低于蓝牙键盘。
+*Turn an old Android phone into a PC keyboard over USB or WiFi.*
 
-[![Build APK](https://github.com/jur10n/KeyBridge/actions/workflows/build-apk.yml/badge.svg)](https://github.com/jur10n/KeyBridge/actions/workflows/build-apk.yml)
-[![Release](https://img.shields.io/github/v/release/jur10n/KeyBridge)](https://github.com/jur10n/KeyBridge/releases/latest)
+[![Build APK](https://github.com/jur10n/phone-as-pc-keyboard/actions/workflows/build-apk.yml/badge.svg)](https://github.com/jur10n/phone-as-pc-keyboard/actions/workflows/build-apk.yml)
+[![Release](https://img.shields.io/github/v/release/jur10n/phone-as-pc-keyboard)](https://github.com/jur10n/phone-as-pc-keyboard/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 ![Platform](https://img.shields.io/badge/Android%20%2B%20Windows-8.0%2B%20%7C%20Win10%2B-green)
 
 <img src="docs/screenshot-full.png" width="49%" alt="全键盘模式"> <img src="docs/screenshot-game.png" width="49%" alt="游戏键盘自由布局">
 
-**下载** → [Latest Release](https://github.com/jur10n/KeyBridge/releases/latest)
+**下载** → [Latest Release](https://github.com/jur10n/phone-as-pc-keyboard/releases/latest)
 
 </div>
 
@@ -48,7 +49,7 @@
 
 ## 快速开始
 
-1. 手机安装 [最新版 APK](https://github.com/jur10n/KeyBridge/releases/latest)，开启「开发者选项 → USB 调试」，数据线连电脑
+1. 手机安装 [最新版 APK](https://github.com/jur10n/phone-as-pc-keyboard/releases/latest)，开启「开发者选项 → USB 调试」，数据线连电脑
 2. 电脑运行 `pc/start_server.bat`（需要 adb；Python 3.6+ 纯标准库，**无需 pip 安装任何依赖**）
 3. App 顶部变绿「已连接」即可使用；横屏体验最佳
 
@@ -57,14 +58,14 @@
 ## 构建
 
 ```bash
-git clone https://github.com/jur10n/KeyBridge.git
-cd KeyBridge
+git clone https://github.com/jur10n/phone-as-pc-keyboard.git
+cd phone-as-pc-keyboard
 ./gradlew :app:assembleDebug
 # 产物: app/build/outputs/apk/debug/app-debug.apk
 ```
 
 需要 JDK 17+ 和 Android SDK（`ANDROID_HOME`）。也可用 Android Studio 直接打开工程，
-或推送到 GitHub 让 [Actions](https://github.com/jur10n/KeyBridge/actions) 自动构建 APK。
+或推送到 GitHub 让 [Actions](https://github.com/jur10n/phone-as-pc-keyboard/actions) 自动构建 APK。
 
 ## 游戏键盘编辑模式（⇄ 调位置）
 
